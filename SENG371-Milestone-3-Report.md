@@ -16,7 +16,7 @@
 ## 3. 
 # Test: Describe how you tested the feature/bug. (Include test protocol and / or screen shots)
 ## 1. "Not Logged In" Warning Tests
-This feature, because it is largely UI-based, was tested with Cypress Functional Tests. A screenshot of the test is provided below. 
+This feature, because it is largely UI-based, was tested with [Cypress Functional Tests](https://www.cypress.io/). A screenshot of the test is provided below. 
 ![image](https://user-images.githubusercontent.com/39814909/163694012-338428a2-23dc-4083-9587-28f6ddcfa5f0.png)
 This test first logs out the user (by clearing the cookie cache). 
 This test then navigates to the "Create Listing" page in the app, and asserts that the banner at the top 

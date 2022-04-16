@@ -16,7 +16,16 @@ If the user is not logged in, a red banner should display at the top of the scre
 - Description: 
 # Implementation: 
 - describe how you implemented the feature or fixed the bug
-## 1. Implementation Details: 
+## 1. "Not Logged In" Warning Implementation Details: 
+This feature was somewhat simple to add, in large part thanks to the good design of the application. 
+First, in the View, we add a placeholder for the warning message that is initialized to the empty string:
+![image](https://user-images.githubusercontent.com/39814909/163694426-782349ae-bab8-46c6-aef3-77e6c102c70a.png)
+![image](https://user-images.githubusercontent.com/39814909/163694433-ab40acb7-cb7d-4255-a8a6-f7c9e12611ec.png)
+  
+Then we add in the business logic to update the string when the call to find the logged in user's username fails: 
+![image](https://user-images.githubusercontent.com/39814909/163694460-c7c3f993-d20c-4312-9f37-fda9d3069789.png)
+
+
 ## 2. 
 ## 3. 
 # Test: Describe how you tested the feature/bug. 

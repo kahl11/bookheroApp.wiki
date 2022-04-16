@@ -30,6 +30,11 @@ First, in the View, we add a placeholder for the warning message that is initial
 Then we add in the business logic to update the string to the error message when the call to find the logged in user's username fails: 
 ![image](https://user-images.githubusercontent.com/39814909/163694460-c7c3f993-d20c-4312-9f37-fda9d3069789.png)
 
+With these two hooked together, we have a complete solution.   
+When the page loads the app checks whether the user is logged in.  
+If the user is logged in, the warning message remains an empty string, and no warning is displayed to the user. 
+If the user is NOT logged in, the warning message updates to the red banner alerting the user that they need to log in. 
+
 
 ## 2. 
 ## 3. 

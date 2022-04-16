@@ -22,7 +22,7 @@ First, in the View, we add a placeholder for the warning message that is initial
 ![image](https://user-images.githubusercontent.com/39814909/163694426-782349ae-bab8-46c6-aef3-77e6c102c70a.png)
 ![image](https://user-images.githubusercontent.com/39814909/163694433-ab40acb7-cb7d-4255-a8a6-f7c9e12611ec.png)
   
-Then we add in the business logic to update the string when the call to find the logged in user's username fails: 
+Then we add in the business logic to update the string to the error message when the call to find the logged in user's username fails: 
 ![image](https://user-images.githubusercontent.com/39814909/163694460-c7c3f993-d20c-4312-9f37-fda9d3069789.png)
 
 

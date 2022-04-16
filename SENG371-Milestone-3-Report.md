@@ -1,4 +1,9 @@
-# Introduction: description of chosen project
+# Introduction: 
+This is a React Native Application for students to upload used textbooks for sale and arrange for in-person sale of the textbooks. 
+Screenshots of the app in use are provided below: 
+![image](https://user-images.githubusercontent.com/39814909/163694628-79128658-0191-49bf-a612-5435c5a4dfeb.png)
+![image](https://user-images.githubusercontent.com/39814909/163694632-c93d4c5a-543f-4fc9-8f9d-fea9b295a3ad.png)
+
 # Selected issues: 
  - describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
 ## 1. Add Feature: Warning to make an account before uploading a listing

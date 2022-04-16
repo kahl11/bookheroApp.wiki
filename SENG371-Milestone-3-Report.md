@@ -43,3 +43,19 @@ I also did manual testing to test a few edge cases.
 
 
 # Team work log (describe a log book of all work that team members performed on this project, including times and tasks performed.)
+Wednesday, April 13th: ALL GROUP MEMBERS - 3 hours: 
+
+- Decide on a new project to use for this milestone. 
+- Decide which issue each person will implement.
+- plan implementations
+- Work on implementing solutions. 
+
+Thursday, April 14th: Russell Waterhouse - 1 hour: 
+- Finish work on issue 1. 
+- Manually test issue 1. 
+- Request help to use automated tests for issue 1. 
+
+Saturday, April 16th: Russell Waterhouse - 1 hour: 
+- Create skeleton for report. 
+- Fill in sections of report relevant to issue 1. 
+

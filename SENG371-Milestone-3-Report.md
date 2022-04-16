@@ -32,7 +32,7 @@ Then we add in the business logic to update the string to the error message when
 
 With these two hooked together, we have a complete solution.   
 When the page loads the app checks whether the user is logged in.  
-If the user is logged in, the warning message remains an empty string, and no warning is displayed to the user. 
+If the user is logged in, the warning message remains an empty string, and no warning is displayed to the user.   
 If the user is NOT logged in, the warning message updates to the red banner alerting the user that they need to log in. 
 
 

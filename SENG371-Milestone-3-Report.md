@@ -42,6 +42,11 @@ If the user is NOT logged in, the warning message updates to the red banner aler
 
 
 ## 2. Null Check on Chat Objects
+In order to prevent the chat page from attempting to render a NULL object, the "recent" object was initialized as an array of two blank strings instead of an empty array. Additionally, when retrieving the data from AsyncStorage, an error check was added in the case a response was not received that set the "recent" object as blank strings. 
+<img src="https://user-images.githubusercontent.com/37052386/163896552-9178c101-bc88-4fec-8fcb-31f65ca945fa.png" width="600"/>
+This ensures that the recent object never is NULL, and in the case of failing to retrieve the previous message and time, the webpage will still render, just will not provide this information. 
+<img src="https://user-images.githubusercontent.com/37052386/163893499-9bbaaaf5-0f3d-4137-b061-34be95c1711f.png" width="600"/>
+This implementation allows for the webpage to effectively render and show the most recent message and time for each chat. 
 
 ## 3. New Posts
 

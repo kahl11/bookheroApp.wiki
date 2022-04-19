@@ -67,8 +67,11 @@ The feature was tested manually first. Then a cypress test was created, which na
 ![image](https://user-images.githubusercontent.com/9000871/163898565-686b68c3-06b2-410b-af66-88200f6d192a.png)
 
 # Git Users
+
 Kevin Ahl: kahl-pm (work account) and kahl11
+
 Russel Waterhouse: Russell-Waterhouse 
+
 Nicole Makarowski: nmakarowski
 
 # Team work log (describe a log book of all work that team members performed on this project, including times and tasks performed.)

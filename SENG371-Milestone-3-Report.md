@@ -1,8 +1,8 @@
 # Introduction: 
 This is a React Native Application for students to upload used textbooks for sale and arrange for in-person sale of the textbooks. 
-Screenshots of the app in use are provided below: 
-![image](https://user-images.githubusercontent.com/39814909/163694628-79128658-0191-49bf-a612-5435c5a4dfeb.png)
-![image](https://user-images.githubusercontent.com/39814909/163694632-c93d4c5a-543f-4fc9-8f9d-fea9b295a3ad.png)
+Screenshots of the app in use are provided below:
+<img src="https://user-images.githubusercontent.com/39814909/163694628-79128658-0191-49bf-a612-5435c5a4dfeb.png" width="200"/>
+<img src="https://user-images.githubusercontent.com/39814909/163694632-c93d4c5a-543f-4fc9-8f9d-fea9b295a3ad.png" width="200"/>
 
 # Selected issues: 
  - describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
@@ -16,14 +16,15 @@ If the user is not logged in, a red banner should display at the top of the scre
 ## 2. Fix Bug: Recent Chat information returning NULL
 - Group Member: Nicole Makarowski
 - Description: Chat page should include list of chats with last sent message and the time the message was sent. The object that retrieved this information would return as NULL and lead to the page attempting to render a NULL object, and the page would crash. To address this, the recent object that holds this information will be initialized as empty strings and implement error catching to address errors when retrieving objects.
-![image](https://user-images.githubusercontent.com/37052386/163896552-9178c101-bc88-4fec-8fcb-31f65ca945fa.png)
+<img src="https://user-images.githubusercontent.com/37052386/163896552-9178c101-bc88-4fec-8fcb-31f65ca945fa.png" width="600"/>
 
 
-## 3. TODO: 
-- Group Member: 
-- Description: 
+## 3. New Posts Widget in homesceen: 
+- Group Member: Kevin Ahl
+- A design mock of the home screen was created, then the "New Page" widget was create for this ticket. The widget shows the 2 most recent book listings on the home screen and clicking one takes the user to the appropriate listing page.
+
 # Implementation: 
-- describe how you implemented the feature or fixed the bug
+
 ## 1. "Not Logged In" Warning Implementation Details: 
 This feature was somewhat simple to add, in large part thanks to the good design of the application. 
 First, in the View, we add a placeholder for the warning message that is initialized to the empty string:
@@ -40,7 +41,15 @@ If the user is NOT logged in, the warning message updates to the red banner aler
 
 
 ## 2. Null Check on Chat Objects
-## 3. 
+
+## 3. New Posts
+
+The mock was created in figma. There was already a figma project with the colors and fonts set up from when I created this project, so I just needed to decide on what I wanted this feature to look like.
+
+<img src="https://user-images.githubusercontent.com/9000871/163897810-559e78f5-705f-4334-8103-babc3b94f7b9.png" width="200"/>
+
+Once the mock was created the component was created. The endpoints for getting the 6 most recent posts already exists because it is used on the listings page. This endpoint could be reused, and the first 2 results would populate the widget. The api calls happen in a useEffect so that they are only called when the page loads. The rest of the work was creating the components that fit any size display. A new style library was added to assist in this. When the project was created it used vanilla, React Native styling, but there are much are powerful and intuitive design libraries available. The library that was chosen was [Emotion](https://emotion.sh/docs/introduction) which is a library I am familiar with and makes styling a component very similar to handling props like you would with any javascript function.
+
 # Test: Describe how you tested the feature/bug. 
 - (Include test protocol and / or screen shots)
 ## 1. "Not Logged In" Warning Tests
@@ -52,7 +61,10 @@ is visible and says "WARNING: YOU ARE NOT LOGGED IN. YOU MUST BE LOGGED IN TO CR
 
 I also did manual testing to test a few edge cases. 
 ## 2. NULL check on Chat Objects
-## 3. 
+## 3. New Posts
+The feature was tested manually first. Then a cypress test was created, which navigates to the home screen, then checks that there are two of the `post-name` objects. Below is a screenshot of the passing test. 
+![image](https://user-images.githubusercontent.com/9000871/163898565-686b68c3-06b2-410b-af66-88200f6d192a.png)
+
 
 
 # Team work log (describe a log book of all work that team members performed on this project, including times and tasks performed.)
@@ -77,3 +89,14 @@ Monday April 18, Nicole Makarowski - 3 hours:
 - Finish work on issue 2
 - Manually test issue 2
 - Fill in sections of report relevant to issue 2
+
+Friday April 15, Kevin Ahl - 1 hour:
+- Create mock for home screen
+
+Saturday April 16, Kevin Ahl - 2 hours:
+- implement new page component
+- create test
+
+Monday April 18, Kevin Ahl - 1 hour:
+- Review code
+- write report

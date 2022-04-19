@@ -6,7 +6,6 @@ Screenshots of the app in use are provided below:
 <img src="https://user-images.githubusercontent.com/39814909/163694632-c93d4c5a-543f-4fc9-8f9d-fea9b295a3ad.png" width="200"/>
 
 # Selected issues: 
- - describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
 ## 1. Add Feature: Warning to make an account before uploading a listing
 - Group Member: Russell Waterhouse
 - Description: A user that is not logged in cannot create a listing on this app. However, a user that is not logged in can attempt to create a listing with no warning that this is a requirement.   
@@ -16,8 +15,7 @@ If the user is not logged in, a red banner should display at the top of the scre
 
 ## 2. Fix Bug: Recent Chat information returning NULL
 - Group Member: Nicole Makarowski
-- Description: Chat page should include list of chats with last sent message and the time the message was sent. The object that retrieved this information would return as NULL and lead to the page attempting to render a NULL object, and the page would crash. To address this, the recent object that holds this information will be initialized as empty strings and implement error catching to address errors when retrieving objects.
-<img src="https://user-images.githubusercontent.com/37052386/163896552-9178c101-bc88-4fec-8fcb-31f65ca945fa.png" width="600"/>
+- Description: Chat page should include list of chats with last sent message and the time the message was sent. The object that retrieved this information would return as NULL and lead to the page attempting to render a NULL object, and the page would crash. This can occur if the bookhero server is down or if it fails to return an object for a given request. To address this, the recent object that holds this information will be initialized as empty strings and implement error catching to address errors when retrieving objects.
 
 
 ## 3. New Posts Widget in homesceen: 
@@ -43,9 +41,9 @@ If the user is NOT logged in, the warning message updates to the red banner aler
 
 ## 2. Null Check on Chat Objects
 In order to prevent the chat page from attempting to render a NULL object, the "recent" object was initialized as an array of two blank strings instead of an empty array. Additionally, when retrieving the data from AsyncStorage, an error check was added in the case a response was not received that set the "recent" object as blank strings. 
-<img src="https://user-images.githubusercontent.com/37052386/163896552-9178c101-bc88-4fec-8fcb-31f65ca945fa.png" width="600"/>
+![](https://user-images.githubusercontent.com/37052386/163896552-9178c101-bc88-4fec-8fcb-31f65ca945fa.png)
 This ensures that the recent object never is NULL, and in the case of failing to retrieve the previous message and time, the webpage will still render, just will not provide this information. 
-<img src="https://user-images.githubusercontent.com/37052386/163893499-9bbaaaf5-0f3d-4137-b061-34be95c1711f.png" width="600"/>
+![](https://user-images.githubusercontent.com/37052386/163893499-9bbaaaf5-0f3d-4137-b061-34be95c1711f.png)
 This implementation allows for the webpage to effectively render and show the most recent message and time for each chat. 
 
 ## 3. New Posts
@@ -56,8 +54,7 @@ The mock was created in figma. There was already a figma project with the colors
 
 Once the mock was created the component was created. The endpoints for getting the 6 most recent posts already exists because it is used on the listings page. This endpoint could be reused, and the first 2 results would populate the widget. The api calls happen in a useEffect so that they are only called when the page loads. The rest of the work was creating the components that fit any size display. A new style library was added to assist in this. When the project was created it used vanilla, React Native styling, but there are much are powerful and intuitive design libraries available. The library that was chosen was [Emotion](https://emotion.sh/docs/introduction) which is a library I am familiar with and makes styling a component very similar to handling props like you would with any javascript function.
 
-# Test: Describe how you tested the feature/bug. 
-- (Include test protocol and / or screen shots)
+# Tests
 ## 1. "Not Logged In" Warning Tests
 This feature, because it is largely UI-based, was tested with [Cypress Functional Tests](https://www.cypress.io/). A screenshot of the test is provided below. 
 ![image](https://user-images.githubusercontent.com/39814909/163694012-338428a2-23dc-4083-9587-28f6ddcfa5f0.png)
@@ -67,6 +64,11 @@ is visible and says "WARNING: YOU ARE NOT LOGGED IN. YOU MUST BE LOGGED IN TO CR
 
 I also did manual testing to test a few edge cases. 
 ## 2. NULL check on Chat Objects
+In order to validate that the recent objects function was performing as expected, chats are sent and validated that the most recent message is present as a preview. 
+![image](https://user-images.githubusercontent.com/37052386/163919487-6d384ed0-5d2f-40b8-bb30-6fad72acc046.png)
+The test first logs in a user, as one must have an account to send a message. Next, a message ("Hello World") is sent to a user, then the chats page is refreshed to validate that this new message appears. This process is then immediately repeated with a different message ("Bye World") to confirm that previous messages/tests are not creating false positives. This test was performed using Cypress Tests in addition to manual testing. 
+![image](https://user-images.githubusercontent.com/37052386/163919299-07510ce1-9d48-4c87-8a1e-189192ce126c.png)
+The page must be reloaded to show the new message, as data is retrieved when the page is rendered. 
 ## 3. New Posts
 The feature was tested manually first. Then a cypress test was created, which navigates to the home screen, then checks that there are two of the `post-name` objects. Below is a screenshot of the passing test. 
 ![image](https://user-images.githubusercontent.com/9000871/163898565-686b68c3-06b2-410b-af66-88200f6d192a.png)
@@ -79,7 +81,7 @@ Russel Waterhouse: Russell-Waterhouse
 
 Nicole Makarowski: nmakarowski
 
-# Team work log (describe a log book of all work that team members performed on this project, including times and tasks performed.)
+# Team work log
 Wednesday, April 13th: ALL GROUP MEMBERS - 3 hours: 
 
 - Decide on a new project to use for this milestone. 
@@ -100,6 +102,7 @@ Monday April 18, Nicole Makarowski - 3 hours:
 - Research and learn React 
 - Finish work on issue 2
 - Manually test issue 2
+- Cypress test for issue 2
 - Fill in sections of report relevant to issue 2
 
 Friday April 15, Kevin Ahl - 1 hour:

@@ -1,6 +1,7 @@
 # Introduction: 
 This is a React Native Application for students to upload used textbooks for sale and arrange for in-person sale of the textbooks. 
 Screenshots of the app in use are provided below:
+
 <img src="https://user-images.githubusercontent.com/39814909/163694628-79128658-0191-49bf-a612-5435c5a4dfeb.png" width="200"/>
 <img src="https://user-images.githubusercontent.com/39814909/163694632-c93d4c5a-543f-4fc9-8f9d-fea9b295a3ad.png" width="200"/>
 

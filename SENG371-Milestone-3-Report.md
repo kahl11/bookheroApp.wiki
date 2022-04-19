@@ -66,7 +66,10 @@ I also did manual testing to test a few edge cases.
 The feature was tested manually first. Then a cypress test was created, which navigates to the home screen, then checks that there are two of the `post-name` objects. Below is a screenshot of the passing test. 
 ![image](https://user-images.githubusercontent.com/9000871/163898565-686b68c3-06b2-410b-af66-88200f6d192a.png)
 
-
+# Git Users
+Kevin Ahl: kahl-pm (work account) and kahl11
+Russel Waterhouse: Russell-Waterhouse 
+Nicole Makarowski: nmakarowski
 
 # Team work log (describe a log book of all work that team members performed on this project, including times and tasks performed.)
 Wednesday, April 13th: ALL GROUP MEMBERS - 3 hours: 

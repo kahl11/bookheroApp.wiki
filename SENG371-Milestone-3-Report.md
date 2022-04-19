@@ -13,9 +13,12 @@ The feature is to check if the user is logged in BEFORE they try to create a lis
 If the user is not logged in, a red banner should display at the top of the screen with the following text:  
 "WARNING: YOU ARE NOT LOGGED IN. YOU MUST BE LOGGED IN TO CREATE A LISTING"  
 
-## 2. TODO: 
-- Group Member: 
-- Description
+## 2. Fix Bug: Recent Chat information returning NULL
+- Group Member: Nicole Makarowski
+- Description: Chat page should include list of chats with last sent message and the time the message was sent. The object that retrieved this information would return as NULL and lead to the page attempting to render a NULL object, and the page would crash. To address this, the recent object that holds this information will be initialized as empty strings and implement error catching to address errors when retrieving objects.
+![image](https://user-images.githubusercontent.com/37052386/163896552-9178c101-bc88-4fec-8fcb-31f65ca945fa.png)
+
+
 ## 3. TODO: 
 - Group Member: 
 - Description: 
@@ -36,7 +39,7 @@ If the user is logged in, the warning message remains an empty string, and no wa
 If the user is NOT logged in, the warning message updates to the red banner alerting the user that they need to log in. 
 
 
-## 2. 
+## 2. Null Check on Chat Objects
 ## 3. 
 # Test: Describe how you tested the feature/bug. 
 - (Include test protocol and / or screen shots)
@@ -48,7 +51,7 @@ This test then navigates to the "Create Listing" page in the app, and asserts th
 is visible and says "WARNING: YOU ARE NOT LOGGED IN. YOU MUST BE LOGGED IN TO CREATE A LISTING"
 
 I also did manual testing to test a few edge cases. 
-## 2. 
+## 2. NULL check on Chat Objects
 ## 3. 
 
 
@@ -69,3 +72,8 @@ Saturday, April 16th: Russell Waterhouse - 1 hour:
 - Create skeleton for report. 
 - Fill in sections of report relevant to issue 1. 
 
+Monday April 18, Nicole Makarowski - 3 hours:
+- Research and learn React 
+- Finish work on issue 2
+- Manually test issue 2
+- Fill in sections of report relevant to issue 2
